@@ -28,16 +28,17 @@
 <div align="center"><br>
     <h3 >LINGUAGENS E FERRAMENTAS</h3><br>
     <img alt="Pytho" src="https://img.shields.io/badge/PYTHON-blue?style=for-the-badge&logo=python&logoColor=white">
-    <img alt="SQL" src="https://img.shields.io/badge/sql-blue?style=for-the-badge&logo=sql&logoColor=white">
+    <img alt="Scrapy" src="https://img.shields.io/badge/SCRAPY-blue?style=for-the-badge&logoColor=white">
+    <img alt="Playwright" src="https://img.shields.io/badge/playwright-blue?style=for-the-badge&logo=Playwright&logoColor=white"> 
+    <img alt="Selenium" src="https://img.shields.io/badge/selenium-blue?style=for-the-badge&logo=selenium&logoColor=white"> 
     <img alt="Pandas" src="https://img.shields.io/badge/PANDAS-blue?style=for-the-badge&logo=pandas&logoColor=white">
     <img alt="Plotly" src="https://img.shields.io/badge/PLOTLY-blue?style=for-the-badge&logo=plotly&logoColor=white">
-    <img alt="Scrapy" src="https://img.shields.io/badge/SCRAPY-blue?style=for-the-badge&logoColor=white">
-    <img alt="Playwright" src="https://img.shields.io/badge/playwright-blue?style=for-the-badge&logo=Playwright&logoColor=white"> <br>
-    <img alt="HTML" src="https://img.shields.io/badge/html-blue?style=for-the-badge&logo=html5&logoColor=white">
-    <img alt="CSS" src="https://img.shields.io/badge/css-blue?style=for-the-badge&logo=css&logoColor=white">
-    <img alt="REACT NATIVE" src="https://img.shields.io/badge/react_native-blue?style=for-the-badge&logo=react&logoColor=white">
-   <img alt="C" src="https://img.shields.io/badge/-blue?style=for-the-badge&logo=c&logoColor=white">  
-   <img alt="Selenium" src="https://img.shields.io/badge/selenium-blue?style=for-the-badge&logo=selenium&logoColor=white">
+  
+  <br>
+    <img alt="C" src="https://img.shields.io/badge/-blue?style=for-the-badge&logo=c&logoColor=white">  
+    <img alt="Assembly" src="https://img.shields.io/badge/ASSEMBLY-blue?style=for-the-badge">  
+    <img alt="Linux" src="https://img.shields.io/badge/Linux-blue?style=for-the-badge&logo=linux&logoColor=white">    
+    <img alt="REACT NATIVE" src="https://img.shields.io/badge/react_native-blue?style=for-the-badge&logo=react&logoColor=white">   
    <img alt="Figma" src="https://img.shields.io/badge/FIGMA-blue?style=for-the-badge&logo=figma&logoColor=white">
    <img alt="Git" src="https://img.shields.io/badge/git-blue?style=for-the-badge&logo=git&logoColor=white">  <br>
 </div> <br><br>
