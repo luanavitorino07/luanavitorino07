@@ -20,7 +20,7 @@
   <br>
     <h3 >SOBRE MIM</h3><br>
     <p > Sou técnica em Desenvolvimento de Sistemas pela ETEC Dr. Júlio Cardoso e estou cursando <br>Sistemas de Informação na USP São Carlos. Atualmente desenvolvo uma pesquisa de coleta <br>e análise de dados aplicadas às Relações Internacionais na UNESP.  Tenho conhecimento <br>nível intermediário em inglês e espanhol.
-    Possuo interesse nas áreas de <br>Ciência de Dados, Engenharia de Software e Cybersegurança.<br>  
+    Possuo interesse nas áreas de <br>Engenharia de Dados, Engenharia de Software e Cybersegurança.<br>  
     </p> <br>
   <h1></h1>
 </div>
