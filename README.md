@@ -32,8 +32,6 @@
     <img alt="Playwright" src="https://img.shields.io/badge/playwright-blue?style=for-the-badge&logo=Playwright&logoColor=white"> 
     <img alt="Selenium" src="https://img.shields.io/badge/selenium-blue?style=for-the-badge&logo=selenium&logoColor=white"> 
     <img alt="Pandas" src="https://img.shields.io/badge/PANDAS-blue?style=for-the-badge&logo=pandas&logoColor=white">
-    <img alt="Plotly" src="https://img.shields.io/badge/PLOTLY-blue?style=for-the-badge&logo=plotly&logoColor=white">
-  
   <br>
     <img alt="C" src="https://img.shields.io/badge/-blue?style=for-the-badge&logo=c&logoColor=white">  
     <img alt="Assembly" src="https://img.shields.io/badge/ASSEMBLY-blue?style=for-the-badge">  
